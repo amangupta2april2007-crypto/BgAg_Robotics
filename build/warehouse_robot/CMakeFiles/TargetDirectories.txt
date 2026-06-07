@@ -1,0 +1,9 @@
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/uninstall.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/warehouse_robot_uninstall.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/test.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/edit_cache.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/rebuild_cache.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/list_install_components.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/install.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/install/local.dir
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/CMakeFiles/install/strip.dir

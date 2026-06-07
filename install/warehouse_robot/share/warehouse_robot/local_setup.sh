@@ -1,0 +1,1 @@
+/home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot/ament_cmake_environment_hooks/local_setup.sh

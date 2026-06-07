@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <!-- Include inertia macros -->
+    <xacro:include filename="inertial_macros.xacro"/>
+
+    <!-- Colors for RViz visualization -->
+    <material name="dark_grey">
+        <color rgba="0.2 0.2 0.2 1.0"/>
+    </material>
+    <material name="blue">
+        <color rgba="0.0 0.0 0.8 1.0"/>
+    </material>
+    <material name="red">
+        <color rgba="0.8 0.0 0.0 1.0"/>
+    </material>
+    <material name="black">
+        <color rgba="0.0 0.0 0.0 1.0"/>
+    </material>
+
+    <!-- Base Footprint: Ground projection link (required for navigation) -->
+    <link name="base_footprint"/>
+
+    <!-- Joint connecting Base Footprint to Base Link -->
+    <!-- Positioned at the bottom center of the robot chassis -->
+    <joint name="base_footprint_joint" type="fixed">
+        <parent link="base_footprint"/>
+        <child link="base_link"/>
+        <!-- center of base_link is 0.125m above the ground footprint (0.05m wheel radius + 0.075m half chassis height) -->
+        <origin xyz="0 0 0.125" rpy="0 0 0"/>
+    </joint>
+
+    <!-- Base Link: The physical main robot chassis -->
+    <link name="base_link">
+        <visual>
+            <geometry>
+                <box size="0.4 0.3 0.15"/>
+            </geometry>
+            <material name="dark_grey"/>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.4 0.3 0.15"/>
+            </geometry>
+        </collision>
+        <!-- Mass 5.0 kg, box dimensions 0.4 x 0.3 x 0.15 -->
+        <xacro:inertial_box mass="5.0" x="0.4" y="0.3" z="0.15"/>
+    </link>
+
+    <!-- Gazebo material colors for base_link -->
+    <gazebo reference="base_link">
+        <material>Gazebo/DarkGrey</material>
+    </gazebo>
+
+</robot>

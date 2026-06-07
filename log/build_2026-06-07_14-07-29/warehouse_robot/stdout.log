@@ -1,0 +1,51 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/build/warehouse_robot
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/camera.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/gazebo_control.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/imu.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/inertial_macros.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/lidar.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/robot.urdf.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/robot_core.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/description/wheel.xacro
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/launch/launch_sim.launch.py
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/launch/rsp.launch.py
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/launch/slam.launch.py
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/launch/teleop.launch.py
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/config/mapper_params_online_async.yaml
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/rviz/robot_config.rviz
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/worlds/warehouse.world
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/maps/.gitkeep
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/package_run_dependencies/warehouse_robot
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/parent_prefix_path/warehouse_robot
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.sh
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/ament_prefix_path.dsv
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/path.sh
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/environment/path.dsv
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.bash
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.sh
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.zsh
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/local_setup.dsv
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.dsv
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/ament_index/resource_index/packages/warehouse_robot
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig.cmake
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/cmake/warehouse_robotConfig-version.cmake
+-- Symlinking: /home/bgag2/Desktop/Test_folder_Robotics/warehouse_robot_ws/install/warehouse_robot/share/warehouse_robot/package.xml

@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="warehouse_robot">
+
+    <!-- Main Assembler Xacro File -->
+    <!-- This file includes all modular descriptions (chassis, wheels, sensors, plugins) and invokes them. -->
+
+    <!-- 1. Include Robot Core (base_footprint, base_link, colors) -->
+    <xacro:include filename="robot_core.xacro"/>
+
+    <!-- 2. Include Wheel macro -->
+    <xacro:include filename="wheel.xacro"/>
+
+    <!-- 3. Include Sensors -->
+    <xacro:include filename="camera.xacro"/>
+    <xacro:include filename="lidar.xacro"/>
+    <xacro:include filename="imu.xacro"/>
+
+    <!-- 4. Include Gazebo control plugins -->
+    <xacro:include filename="gazebo_control.xacro"/>
+
+    <!-- 5. Instantiate the 4 wheels -->
+    <!-- front_left:  x_reflect = 1,  y_reflect = 1 -->
+    <!-- front_right: x_reflect = 1,  y_reflect = -1 -->
+    <!-- back_left:   x_reflect = -1, y_reflect = 1 -->
+    <!-- back_right:  x_reflect = -1, y_reflect = -1 -->
+    <xacro:create_wheel name="front_left" x_reflect="1" y_reflect="1"/>
+    <xacro:create_wheel name="front_right" x_reflect="1" y_reflect="-1"/>
+    <xacro:create_wheel name="back_left" x_reflect="-1" y_reflect="1"/>
+    <xacro:create_wheel name="back_right" x_reflect="-1" y_reflect="-1"/>
+
+    <!-- 6. Instantiate sensors -->
+    <xacro:create_camera/>
+    <xacro:create_lidar/>
+    <xacro:create_imu/>
+
+</robot>
